@@ -1,4 +1,4 @@
-# Q1
+# Quiz
 
 Quiz app with account registration, profiles, and an admin panel.
 
@@ -25,4 +25,3 @@ Run the type check:
 ```bash
 bun run typecheck
 ```
-# Quiz
