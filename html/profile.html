@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="header-button" href="/">Home</a>
+            <a class="header-button" id="login-link" href="/html/login.html">Login</a>
+            <a class="header-button" id="profile-link" href="/html/profile.html"></a>
+        </nav>
+    </header>
+
+    <main class="profile">
+
+        <div class="profile-container">
+            <h1 class="title">Profile</h1>
+            <div class="user">
+
+                <p id="user-name"></p>
+                <p id="user-email"></p>
+                <p id="user-role"></p>
+
+            </div>
+            <a href="change-password.html" class="change-password">Change Password</a>
+            <a href="#" class="logout" id="logout">Logout</a>
+
+        </div>
+    </main>
+
+    <script src="../js/profile.js" defer></script>
+    <script src="../js/auth-ui.js" defer></script>
+</body>
+</html>

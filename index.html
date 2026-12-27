@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <header>
+    <nav>
+      <a class="header-button" href="/">Home</a>
+      <a class="header-button" id="login-link" href="/html/login.html">Login</a>
+      <a class="header-button" id="profile-link" href="/html/profile.html"></a>
+    </nav>
+  </header>
+  <main>
+    <div class="welcome-container">
+      <h1 class="welcome">Hi! This is a quiz, and you can win it</h1>
+      <h2>Choose a quiz theme</h2>
+      <div id="quiz-list" class="quiz-list-container" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/auth-ui.js" defer></script>
+</html>

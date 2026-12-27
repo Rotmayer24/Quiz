@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Registration</title>
+    <link href="../style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="header-button" href="/">Home</a>
+        <a class="header-button" id="login-link" href="/html/login.html">Login</a>
+        <a class="header-button" id="profile-link" href="/html/profile.html"></a>
+      </nav>
+    </header>
+
+    <main class="reg">
+      <h1 class="title">Registration</h1>
+      <a href="login.html">Already have an account?</a>
+      <form id="registerForm">
+        <input id="username" name="name" type="text" placeholder="Username" autocomplete="name" required />
+        <input id="email" name="email" type="email" placeholder="Email" autocomplete="email" required />
+        <input id="password" name="password" type="password" placeholder="Password" autocomplete="new-password" minlength="8" required />
+        <button class="btn-reg" type="submit">Register</button>
+      </form>
+
+      <p id="message"></p>
+    </main>
+
+      <script src="../js/account.js" defer></script>
+      <script src="../js/auth-ui.js" defer></script>
+  </body>
+</html>

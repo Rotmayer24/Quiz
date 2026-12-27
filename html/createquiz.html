@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create your own Quiz</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="header-button" href="/">Home</a>
+        <a class="header-button" id="login-link" href="/html/login.html">Login</a>
+        <a class="header-button" id="profile-link" href="/html/profile.html"></a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="welcome-container create-quiz">
+        <h1>Create your own Quiz</h1>
+        <p class="create-quiz-hint">
+          Your quiz is visible only to you. You can complete it once.
+        </p>
+
+        <form id="create-quiz-form" class="quiz-form" novalidate>
+          <label for="quiz-title">Quiz title</label>
+          <input
+            id="quiz-title"
+            type="text"
+            maxlength="100"
+            placeholder="My quiz"
+            autocomplete="off"
+            required
+          />
+
+          <div id="questions-container" class="questions-container"></div>
+
+          <button type="button" id="add-question" class="btn-login quiz-secondary-btn">
+            + Add question
+          </button>
+          <button type="submit" id="save-quiz" class="start-btn">Save quiz</button>
+        </form>
+
+        <p id="message" role="alert"></p>
+        <a class="redirect" href="/">Back to home</a>
+      </div>
+    </main>
+
+    <script src="../js/create-quiz.js" defer></script>
+    <script src="../js/auth-ui.js" defer></script>
+  </body>
+</html>
