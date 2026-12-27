@@ -25,3 +25,4 @@ Run the type check:
 ```bash
 bun run typecheck
 ```
+# Quiz
